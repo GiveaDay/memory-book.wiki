@@ -1,0 +1,33 @@
+Some research on uploading and playing video
+
+
+# Approach 1
+
+Develop our own code for uploading, encoding and playback.
+
+Recording:
+* https://web.dev/media-recording-video/
+* https://web.dev/getusermedia-intro/
+* https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Recording_a_media_element
+
+Encoding:
+* https://ffmpeg.org/
+* https://libav.org/
+
+Playback:
+* S3 + <video> tag in HTML
+
+## Advantages
+* Can be completely self contained on the VM (+S3 for storage)
+
+## Disadvantages
+* Quite a number of moving parts (recording, encoding, playback) that might be a little bit fragile 
+* The encoding library need to be installed if you want to host the site locally (although a view-only version is possible without the encoding library)
+* The VM might need to be a bit more beefy to handle the encoding, and we probably need to write some code to queue the video conversions, so that only one conversion runs at a time.
+
+
+# Approach 2
+
+Use an existing site (e.g. vimeo) that will host the video files.
+
+--> I could not find an easy way to record a quick video in Vimeo using my webcam? Also in youtube this did not seem possible?
