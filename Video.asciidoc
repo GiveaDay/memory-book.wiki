@@ -5,16 +5,16 @@ Some research on uploading and playing video
 
 Develop our own code for uploading, encoding and playback.
 
-Recording:
+## Recording
 * https://web.dev/media-recording-video/
 * https://web.dev/getusermedia-intro/
 * https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Recording_a_media_element
 
-Encoding:
+## Encoding
 * https://ffmpeg.org/
 * https://libav.org/
 
-Playback:
+## Playback
 * S3 + <video> tag in HTML
 
 ## Advantages
